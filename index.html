@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tack Time - 支持与帮助 (Support & FAQ)</title>
+    <style>
+        :root {
+            --bg-color: #f8f9fa;
+            --card-bg: #ffffff;
+            --text-primary: #1d1d1f;
+            --text-secondary: #86868b;
+            --accent-color: #0071e3;
+            --accent-hover: #0077ed;
+            --border-color: rgba(0, 0, 0, 0.08);
+            --shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+            --font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Icons", "Helvetica Neue", Helvetica, Arial, sans-serif;
+        }
+
+        @media (prefers-color-scheme: dark) {
+            :root {
+                --bg-color: #000000;
+                --card-bg: #1c1c1e;
+                --text-primary: #f5f5f7;
+                --text-secondary: #86868b;
+                --border-color: rgba(255, 255, 255, 0.1);
+                --shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+            }
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: var(--bg-color);
+            color: var(--text-primary);
+            font-family: var(--font-family);
+            line-height: 1.6;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 50px;
+            padding-top: 20px;
+        }
+
+        .app-title {
+            font-size: 36px;
+            font-weight: 700;
+            letter-spacing: -0.5px;
+            margin: 0 0 10px 0;
+        }
+
+        .app-subtitle {
+            font-size: 18px;
+            color: var(--text-secondary);
+            margin: 0;
+            font-weight: 400;
+        }
+
+        .card {
+            background-color: var(--card-bg);
+            border-radius: 18px;
+            padding: 32px;
+            margin-bottom: 30px;
+            box-shadow: var(--shadow);
+            border: 1px solid var(--border-color);
+            transition: transform 0.2s ease;
+        }
+
+        .contact-box {
+            text-align: center;
+            background: linear-gradient(135deg, rgba(0,113,227,0.1), rgba(0,113,227,0.05));
+            border: 1px solid rgba(0, 113, 227, 0.2);
+        }
+
+        .contact-title {
+            font-size: 22px;
+            font-weight: 600;
+            margin: 0 0 12px 0;
+        }
+
+        .email-address {
+            font-size: 24px;
+            font-weight: 700;
+            color: var(--accent-color);
+            margin: 16px 0;
+            word-break: break-all;
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: var(--accent-color);
+            color: #ffffff;
+            padding: 12px 28px;
+            border-radius: 98px;
+            font-size: 16px;
+            font-weight: 600;
+            text-decoration: none;
+            transition: background-color 0.2s ease;
+            margin-top: 8px;
+        }
+
+        .btn:hover {
+            background-color: var(--accent-hover);
+        }
+
+        .section-title {
+            font-size: 24px;
+            font-weight: 700;
+            margin: 40px 0 20px 0;
+            border-bottom: 1px solid var(--border-color);
+            padding-bottom: 12px;
+        }
+
+        .faq-item {
+            margin-bottom: 24px;
+        }
+
+        .faq-q {
+            font-size: 18px;
+            font-weight: 600;
+            margin: 0 0 8px 0;
+            color: var(--text-primary);
+        }
+
+        .faq-a {
+            font-size: 15px;
+            color: var(--text-secondary);
+            margin: 0;
+            line-height: 1.6;
+        }
+
+        footer {
+            text-align: center;
+            padding: 40px 0 20px 0;
+            font-size: 14px;
+            color: var(--text-secondary);
+            border-top: 1px solid var(--border-color);
+            margin-top: 50px;
+        }
+
+        .language-badge {
+            display: inline-block;
+            font-size: 12px;
+            background-color: var(--border-color);
+            padding: 3px 10px;
+            border-radius: 6px;
+            margin-bottom: 12px;
+            color: var(--text-secondary);
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <span class="language-badge">EN / 中文 / 日本語</span>
+        <h1 class="app-title">Tack Time</h1>
+        <p class="app-subtitle">技术支持与常见问题解答 / Technical Support & FAQ</p>
+    </header>
+
+    <!-- 联系支持卡片 -->
+    <div class="card contact-box">
+        <h2 class="contact-title">需要帮助？联系我们的技术支持团队</h2>
+        <p style="color: var(--text-secondary); margin: 0; font-size: 15px;">
+            如果您在安装、购买或使用过程中遇到任何问题，欢迎随时通过邮件联系我们：
+        </p>
+        <div class="email-address">funfunsupport@163.com</div>
+        <a href="mailto:funfunsupport@163.com?subject=Tack%20Time%20App%20Support" class="btn">立即发送邮件 / Contact Us</a>
+        <p style="color: var(--text-secondary); margin: 16px 0 0 0; font-size: 13px;">
+            我们通常会在 24 小时内回复您的咨询。
+        </p>
+    </div>
+
+    <h2 class="section-title">常见问题解答 (FAQ)</h2>
+
+    <!-- FAQ 卡片 -->
+    <div class="card">
+        <div class="faq-item">
+            <h3 class="faq-q">Q1: 如何切换时钟表盘或调整屏幕常亮？ (How to change clock faces or keep screen on?)</h3>
+            <p class="faq-a">
+                中文：在主时钟页面，点击屏幕唤出设置菜单或左右滑动即可轻松切换不同表盘。在设置菜单中，您可以自由开启或关闭“屏幕常亮”以防止设备自动锁屏。<br><br>
+                EN: On the clock page, tap the screen to bring up the menu or swipe left/right to change faces. You can toggle the "Always-On" mode in the settings menu to prevent automatic screen locking.
+            </p>
+        </div>
+
+        <div class="faq-item">
+            <h3 class="faq-q">Q2: 专注统计数据是否支持云端同步？ (Does it support cloud sync for focus stats?)</h3>
+            <p class="faq-a">
+                中文：是的，Tack Time 支持 iCloud 数据同步。只要您的设备登录了同一个 Apple ID 并开启了 iCloud 权限，专注数据会自动在多个设备之间无缝同步。<br><br>
+                EN: Yes, Tack Time supports iCloud data synchronization. As long as your devices are logged into the same Apple ID with iCloud enabled, your focus history will sync seamlessly.
+            </p>
+        </div>
+
+        <div class="faq-item">
+            <h3 class="faq-q">Q3: 购买 Pro 高级版后换新手机需要重新购买吗？ (Do I need to repurchase Pro on a new device?)</h3>
+            <p class="faq-a">
+                中文：不需要。Tack Time Pro 是一次性买断制，与您的 Apple ID 绑定。在更换新设备或同账号的其他设备上，只需在购买页面点击“恢复购买 (Restore Purchase)”即可找回权益。<br><br>
+                EN: No. Tack Time Pro is a one-time purchase tied to your Apple ID. On new devices, simply tap "Restore Purchase" on the upgrade page to regain access.
+            </p>
+        </div>
+
+        <div class="faq-item">
+            <h3 class="faq-q">Q4: 遇到表盘动画卡顿或显示异常怎么办？ (What if I experience UI glitches?)</h3>
+            <p class="faq-a">
+                中文：建议您先尝试在后台完全关闭应用并重新打开，或者将 App 更新至最新版本。如果问题持续，请附带屏幕截图和设备型号发送邮件至技术支持邮箱。<br><br>
+                EN: We recommend force closing the app and restarting it, or updating to the latest version. If the issue persists, please email us with screenshots and your device model.
+            </p>
+        </div>
+    </div>
+
+    <!-- 隐私政策与说明 -->
+    <h2 class="section-title">隐私与数据安全 (Privacy Policy)</h2>
+    <div class="card" style="padding: 24px;">
+        <p style="margin: 0; font-size: 15px; color: var(--text-secondary);">
+            <strong>中文：</strong> Tack Time 非常重视您的隐私。所有的番茄钟专注记录和设置数据均仅保存在您的本地设备或您私人的 iCloud 存储空间中。我们绝不会收集、存储或向任何第三方分享您的个人敏感数据。<br><br>
+            <strong>English:</strong> We deeply respect your privacy. All your Pomodoro focus data and settings are stored locally on your device or in your personal iCloud container. We do not collect, track, or sell your personal data.
+        </p>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Tack Time. All rights reserved.</p>
+    </footer>
+</div>
+
+</body>
+</html>
